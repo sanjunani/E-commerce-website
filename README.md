@@ -156,3 +156,42 @@ Below is the color palette used in this application:
 
 - MIT License
 - Copyright 2020 © [Maryam Aljanabi](https://github.com/maryamaljanabi)
+## Personal Contributions
+
+- Configured and tested the application in a local development environment.
+- Fixed HTTP 500 errors caused by missing category and product records.
+- Implemented dynamic array-length validation in EJS templates.
+- Added validation to prevent undefined product category errors.
+- Improved server-side error logging for debugging.
+- Tested customer registration, login, product browsing and shopping cart functionalities.
+
+## Application Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Product Listing
+![Products](screenshots/products.png)
+
+### Product Details
+![Product Details](screenshots/product-details.png)
+
+### Shopping Cart
+![Shopping Cart](screenshots/shopping-cart.png)
+
+### Login Page
+![Login](screenshots/login.png)
+
+### Registration Page
+![Registration](screenshots/registration.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+## Current Project Status
+
+- Local application setup completed.
+- MongoDB database connectivity established.
+- Homepage rendering errors resolved.
+- Customer functionalities tested.
+- Payment integration and dependency security improvements are pending.
